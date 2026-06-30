@@ -1,0 +1,7 @@
+isbn,titulo,autor,genero,ano_publicacao,editora,paginas,status,localizacao
+978-8535914849,1984,George Orwell,Distopia,1949,Companhia das Letras,416,emprestado,"Estante A1, Prateleira 2"
+978-8535914849,1984,George Orwell,Distopia,1984,Companhia das Letras,416,emprestado,"Estante A1, Prateleira 2"
+111-1111111111,1984,George Orwell,Distopia,1949,Companhia das Letras,416,emprestado,"Estante A1, Prateleira 2"
+123123,a praga ,gustavo,ficção,2025,cotemig,20,disponivel,belo horizonte
+101010',copa,brasil,futebol,2026,fifa,200,disponivel,brazil
+10101010',gagaga,gagaga,gagaga,2025,gagag,202202,disponivel,gagaga

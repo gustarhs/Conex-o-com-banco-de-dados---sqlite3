@@ -1,0 +1,16 @@
+{%extends "base.html"%}
+
+{%block conteudo%}
+    <h1>Editar Livro</h1>
+    <form action="/livros/{{ livro[0].isbn }}/editar" method="POST">        
+        <input type="text" name="isbn" placeholder="ISBN" value="{{livro[0].isbn}}">
+        <input type="text" name="titulo" placeholder="Título" value="{{livro[0].titulo}}">
+        <input type="text" name="genero" placeholder="Gênero" value="{{livro[0].genero}}">
+        <input type="text" name="autor" placeholder="Autor" value="{{livro[0].autor}}">
+        <input type="number" name="ano_publicacao" placeholder="Ano" value="{{livro[0].ano_publicacao}}">
+        <input type="text" name="editora" placeholder="Editora" value="{{livro[0].editora}}">
+        <input type="text" name="paginas" placeholder="Páginas" value="{{livro[0].paginas}}">
+        <input type="text" name="localizacao" placeholder="Localização" value="{{livro[0].localizacao}}">
+        <button type="submit">Enviar</button>
+    </form>
+{%endblock%}    
